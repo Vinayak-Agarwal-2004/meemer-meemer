@@ -1,0 +1,15 @@
+# Secrets
+.env
+*.session
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Data (too large for git)
+video/
+chroma_db/
+output/
+meme_dataset.jsonl
+usage_report.json
